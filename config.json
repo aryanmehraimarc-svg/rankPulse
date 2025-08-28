@@ -1,0 +1,15 @@
+{
+    "specific_pages" : 3,
+    "specific_target_website" : [
+        "expertmarketresearch",
+        "imarcgroup"
+    ],
+    "specific_input_sheet" : "200keywords.xlsx",
+
+    "general_pages" : 3,
+    "general_target_website" : [
+        "expertmarketresearch",
+        "imarcgroup"
+    ],
+    "general_input_sheet" : "200keywords.xlsx"
+}
